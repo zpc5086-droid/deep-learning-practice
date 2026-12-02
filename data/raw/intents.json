@@ -1,0 +1,182 @@
+[
+  {
+    "id": "shipping_time",
+    "name": "物流时效",
+    "description": "咨询发货后多久送达、不同地区时效、是否加急等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "shipping_fee",
+    "name": "运费规则",
+    "description": "咨询包邮门槛、运费金额、偏远地区运费、退货运费等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "dispatch_time",
+    "name": "发货时间",
+    "description": "咨询下单后多久发货、预售发货、截单时间、缺货补发等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "order_tracking",
+    "name": "订单查询",
+    "description": "查询订单状态、物流轨迹、签收异常、快递员联系方式等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "address_change",
+    "name": "修改地址",
+    "description": "咨询未发货/已发货改地址、改收件人、改派费用等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "order_cancel",
+    "name": "取消订单",
+    "description": "咨询取消条件、取消后退款、优惠券退回、拒收等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "refund",
+    "name": "退款",
+    "description": "咨询退款申请、到账时间、退款失败、部分退款等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "return",
+    "name": "退货",
+    "description": "咨询7天无理由、退货条件、退货运费、退货地址等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "exchange",
+    "name": "换货",
+    "description": "咨询换尺码/颜色、换货流程、运费、差价、换货次数等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "quality_issue",
+    "name": "质量问题",
+    "description": "咨询商品破损、少件、变质、质量瑕疵、赔偿等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "invoice",
+    "name": "发票",
+    "description": "咨询开票、专票、电子发票、发票抬头修改、补开等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "payment",
+    "name": "支付方式",
+    "description": "咨询支持的支付方式、分期、支付失败、扣款异常等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "coupon",
+    "name": "优惠券",
+    "description": "咨询领券、用券门槛、叠加规则、退款退券、过期补发等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "points",
+    "name": "积分会员",
+    "description": "咨询积分获取/抵扣/过期、会员权益、自动续费等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "product_info",
+    "name": "商品咨询",
+    "description": "咨询库存、颜色、尺码、参数、补货、定制等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "warranty",
+    "name": "保修售后",
+    "description": "咨询保修期限、维修流程、人为损坏、过保维修等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "human_service",
+    "name": "转人工",
+    "description": "咨询人工客服时间、入口、电话、排队、回电等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "complaint",
+    "name": "投诉建议",
+    "description": "咨询投诉渠道、处理时效、二次复核、隐私保护等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "promotion",
+    "name": "促销活动",
+    "description": "咨询近期活动、保价、赠品、满减叠加、活动退货等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  },
+  {
+    "id": "delivery_area",
+    "name": "配送范围",
+    "description": "咨询是否配送到某地、偏远地区、港澳台/海外、驿站等",
+    "num_kb": 15,
+    "num_train": 21,
+    "num_dev": 6,
+    "num_test": 6
+  }
+]

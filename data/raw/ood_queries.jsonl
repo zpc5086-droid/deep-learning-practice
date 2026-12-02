@@ -1,0 +1,30 @@
+{"query_id": "ood_01", "intent": "ood", "intent_name": "域外问题", "question": "今天上海天气怎么样？", "split": "ood"}
+{"query_id": "ood_02", "intent": "ood", "intent_name": "域外问题", "question": "帮我写一首关于春天的诗", "split": "ood"}
+{"query_id": "ood_03", "intent": "ood", "intent_name": "域外问题", "question": "推荐几只最近能涨的股票", "split": "ood"}
+{"query_id": "ood_04", "intent": "ood", "intent_name": "域外问题", "question": "帮我订一张明天去北京的机票", "split": "ood"}
+{"query_id": "ood_05", "intent": "ood", "intent_name": "域外问题", "question": "附近有什么好吃的火锅店？", "split": "ood"}
+{"query_id": "ood_06", "intent": "ood", "intent_name": "域外问题", "question": "讲个笑话吧", "split": "ood"}
+{"query_id": "ood_07", "intent": "ood", "intent_name": "域外问题", "question": "把“你好”翻译成英文", "split": "ood"}
+{"query_id": "ood_08", "intent": "ood", "intent_name": "域外问题", "question": "帮我写一段 Python 快速排序代码", "split": "ood"}
+{"query_id": "ood_09", "intent": "ood", "intent_name": "域外问题", "question": "解一道一元二次方程", "split": "ood"}
+{"query_id": "ood_10", "intent": "ood", "intent_name": "域外问题", "question": "我最近失眠，吃什么药？", "split": "ood"}
+{"query_id": "ood_11", "intent": "ood", "intent_name": "域外问题", "question": "我想离婚，财产怎么分？", "split": "ood"}
+{"query_id": "ood_12", "intent": "ood", "intent_name": "域外问题", "question": "怎么追一个女生？", "split": "ood"}
+{"query_id": "ood_13", "intent": "ood", "intent_name": "域外问题", "question": "王者荣耀怎么上分？", "split": "ood"}
+{"query_id": "ood_14", "intent": "ood", "intent_name": "域外问题", "question": "推荐一部好看的电影", "split": "ood"}
+{"query_id": "ood_15", "intent": "ood", "intent_name": "域外问题", "question": "今天有什么足球比赛？", "split": "ood"}
+{"query_id": "ood_16", "intent": "ood", "intent_name": "域外问题", "question": "帮我算一下双色球号码", "split": "ood"}
+{"query_id": "ood_17", "intent": "ood", "intent_name": "域外问题", "question": "比特币现在能买吗？", "split": "ood"}
+{"query_id": "ood_18", "intent": "ood", "intent_name": "域外问题", "question": "帮我写一篇 800 字的作文", "split": "ood"}
+{"query_id": "ood_19", "intent": "ood", "intent_name": "域外问题", "question": "帮我改一下简历", "split": "ood"}
+{"query_id": "ood_20", "intent": "ood", "intent_name": "域外问题", "question": "怎么做一份 PPT？", "split": "ood"}
+{"query_id": "ood_21", "intent": "ood", "intent_name": "域外问题", "question": "画一张猫的图片", "split": "ood"}
+{"query_id": "ood_22", "intent": "ood", "intent_name": "域外问题", "question": "你相信外星人吗？", "split": "ood"}
+{"query_id": "ood_23", "intent": "ood", "intent_name": "域外问题", "question": "给我讲个鬼故事", "split": "ood"}
+{"query_id": "ood_24", "intent": "ood", "intent_name": "域外问题", "question": "怎么减肥最快？", "split": "ood"}
+{"query_id": "ood_25", "intent": "ood", "intent_name": "域外问题", "question": "明天会下雨吗？", "split": "ood"}
+{"query_id": "ood_26", "intent": "ood", "intent_name": "域外问题", "question": "帮我设置一个闹钟", "split": "ood"}
+{"query_id": "ood_27", "intent": "ood", "intent_name": "域外问题", "question": "推荐一首周杰伦的歌", "split": "ood"}
+{"query_id": "ood_28", "intent": "ood", "intent_name": "域外问题", "question": "怎么学英语口语？", "split": "ood"}
+{"query_id": "ood_29", "intent": "ood", "intent_name": "域外问题", "question": "帮我查一下历史事件", "split": "ood"}
+{"query_id": "ood_30", "intent": "ood", "intent_name": "域外问题", "question": "你能做数学作业吗？", "split": "ood"}

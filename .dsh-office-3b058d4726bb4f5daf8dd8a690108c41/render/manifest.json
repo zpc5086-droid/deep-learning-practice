@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "pdfium",
+  "source": "saved",
+  "inputPath": "C:\\Users\\Administrator\\Desktop\\深度学习实践\\Deep_Learning\\Deep_Learning\\大作业\\ecommerce_faq_out\\report\\PB23231832+赵鹏程+电商客服FAQ自动问答系统.pdf",
+  "sourceSha256": "286f5cf26333fc3f123cd0b1725d949ebaa1aad15558930545544eacc7d8678f",
+  "dpi": 144,
+  "pageCount": 28,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\Administrator\\Desktop\\深度学习实践\\Deep_Learning\\Deep_Learning\\大作业\\ecommerce_faq_out\\.dsh-office-3b058d4726bb4f5daf8dd8a690108c41\\render\\page-0001.png",
+      "width": 1191,
+      "height": 1684,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 113036
+    },
+    {
+      "index": 2,
+      "page": 27,
+      "path": "C:\\Users\\Administrator\\Desktop\\深度学习实践\\Deep_Learning\\Deep_Learning\\大作业\\ecommerce_faq_out\\.dsh-office-3b058d4726bb4f5daf8dd8a690108c41\\render\\page-0002.png",
+      "width": 1191,
+      "height": 1684,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 291312
+    },
+    {
+      "index": 3,
+      "page": 28,
+      "path": "C:\\Users\\Administrator\\Desktop\\深度学习实践\\Deep_Learning\\Deep_Learning\\大作业\\ecommerce_faq_out\\.dsh-office-3b058d4726bb4f5daf8dd8a690108c41\\render\\page-0003.png",
+      "width": 1191,
+      "height": 1684,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 37541
+    }
+  ],
+  "missingFonts": []
+}

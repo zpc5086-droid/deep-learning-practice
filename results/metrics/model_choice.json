@@ -1,0 +1,6 @@
+{
+  "name": "textcnn",
+  "kind": "deep",
+  "val_macro_f1": 0.9490476190476193,
+  "checkpoint": "results\\checkpoints\\textcnn_best.pt"
+}

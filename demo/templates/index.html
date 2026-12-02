@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>星选商城 · 智能客服</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">星</div>
+        <div class="brand-text">
+          <h1>星选商城 · 智能客服</h1>
+          <p>FAQ 自动问答 · 意图识别 · 多轮上下文</p>
+        </div>
+      </div>
+      <div class="status">
+        <span class="status-dot"></span>
+        <span>在线</span>
+        <span class="status-sep">·</span>
+        <span>平均响应 3 ms</span>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="chat-card">
+        <div class="chat-head">
+          <div class="agent">
+            <div class="avatar">星</div>
+            <div>
+              <div class="agent-name">客服小星</div>
+              <div class="agent-sub">已接入 300 条店铺 FAQ</div>
+            </div>
+          </div>
+          <button id="reset" class="ghost-btn" type="button">清空对话</button>
+        </div>
+
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <div class="quick-row" id="quick-row">
+          <button class="chip" data-q="我的订单 SX20261117001 到哪了？">查订单物流</button>
+          <button class="chip" data-q="怎么退货？">退货流程</button>
+          <button class="chip" data-q="满多少包邮？">运费规则</button>
+          <button class="chip" data-q="能开发票吗？">开发票</button>
+          <button class="chip" data-q="转人工">转人工</button>
+        </div>
+
+        <form id="chat-form" class="composer">
+          <input id="input" type="text" autocomplete="off" maxlength="120"
+                 placeholder="请输入您的问题，例如：我的订单到哪了？">
+          <button type="submit" class="send-btn">
+            <span>发送</span>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 2 11 13"></path><path d="m22 2-7 20-4-9-9-4Z"></path>
+            </svg>
+          </button>
+        </form>
+        <div class="hint">演示环境：店铺与订单均为虚构数据；“转人工”可体验拒识/兜底流程。</div>
+      </section>
+
+      <aside class="side">
+        <div class="panel">
+          <div class="panel-title">
+            <span>AI 决策面板</span>
+            <span class="live-badge">实时</span>
+          </div>
+          <div class="metric">
+            <span>识别意图</span>
+            <b id="intent">—</b>
+          </div>
+          <div class="metric">
+            <span>置信度</span>
+            <b id="confidence">—</b>
+          </div>
+          <div class="confidence-bar"><div id="confidence-fill"></div></div>
+          <div class="metric">
+            <span>检索得分</span>
+            <b id="lexical">—</b>
+          </div>
+          <div class="metric">
+            <span>上下文</span>
+            <b id="context">—</b>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title">
+            <span>知识库命中</span>
+            <span id="source-count" class="muted">Top-3</span>
+          </div>
+          <div id="sources" class="sources">
+            <div class="empty">发送问题后显示召回来源</div>
+          </div>
+        </div>
+
+        <div class="panel script-panel">
+          <div class="panel-title"><span>演示脚本</span><span class="muted">建议 40–60 s</span></div>
+          <div class="step"><b>01</b><span>查订单：输入订单号，观察槽位与物流卡片</span></div>
+          <div class="step"><b>02</b><span>问退货：多轮追问“那什么时候退款”</span></div>
+          <div class="step"><b>03</b><span>问域外问题，展示拒识与转人工兜底</span></div>
+        </div>
+
+        <div class="panel info-panel">
+          <div class="panel-title"><span>系统信息</span></div>
+          <div class="kv"><span>意图类别</span><b>20</b></div>
+          <div class="kv"><span>FAQ 条目</span><b>300</b></div>
+          <div class="kv"><span>意图模型</span><b>TextCNN</b></div>
+          <div class="kv"><span>检索</span><b>BM25 + Char TF-IDF</b></div>
+          <div class="kv"><span>拒识</span><b>领域词 + 置信度</b></div>
+        </div>
+      </aside>
+    </main>
+  </div>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

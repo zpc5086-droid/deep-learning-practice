@@ -1,0 +1,20 @@
+{
+  "deploy_model": "textcnn",
+  "test_intent_accuracy": 0.9833,
+  "test_macro_f1": 0.9832,
+  "test_coverage": 1.0,
+  "test_answer_accuracy": 0.9833,
+  "ood_rejection_rate": 1.0,
+  "hard_ood_rejection_rate": 0.1333,
+  "latency_ms_mean": 3.04,
+  "latency_ms_p95": 5.1,
+  "retrieval_lexical_only_recall@1": 0.35,
+  "retrieval_hybrid_recall@1": 0.925,
+  "threshold": {
+    "tau_intent": 0.1,
+    "tau_lexical": 0.0,
+    "dev_coverage": 1.0,
+    "ood_dev_rejection": 1.0,
+    "balanced_f1": 1.0
+  }
+}
